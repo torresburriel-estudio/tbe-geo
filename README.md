@@ -35,6 +35,8 @@ It also works with `?format=md`, with Polylang language prefixes, and it respect
 
 Page caches can serve cached pages before WordPress loads its plugins, and then those visits are not counted. With WP Super Cache, add the bot names to **Settings → WP Super Cache → Advanced → Rejected User Agents**. The plugin checks it and tells you which ones are missing.
 
+Server caches in front of WordPress, such as the reverse proxy of many hosting companies or a CDN, have the same effect, and the plugin cannot see them. If a bot asks for an HTML page that such a cache already holds, the visit never reaches WordPress. Visits to the Markdown version, which is never cached, and to the static files in the list are always counted. To count everything, the cache has to let AI bots through, or you have to read the server access logs.
+
 ## Requirements
 
 - WordPress 6.0 or later.
