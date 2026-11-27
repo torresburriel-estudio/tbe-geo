@@ -1,0 +1,327 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: TBE GEO 1.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/torresburriel-estudio/tbe-geo/issues\n"
+"POT-Creation-Date: 2026-11-27T23:02:58+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: Torresburriel Estudio <info@torresburriel.com>\n"
+"Language-Team: Torresburriel Estudio\n"
+"Language: es_ES\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: tbe-geo\n"
+"X-Generator: WP-CLI 2.12.0\n"
+
+#. Plugin Name of the plugin
+#: tbe-geo.php
+msgid "TBE GEO"
+msgstr "TBE GEO"
+
+#. Plugin URI of the plugin
+#: tbe-geo.php
+msgid "https://github.com/torresburriel-estudio/tbe-geo"
+msgstr "https://github.com/torresburriel-estudio/tbe-geo"
+
+#. Description of the plugin
+#: tbe-geo.php
+msgid ""
+"See which AI crawlers and assistants read your website, and give them a "
+"clean Markdown version of every post and page."
+msgstr ""
+"Descubre qué rastreadores y asistentes de IA leen tu web y ofréceles una "
+"versión limpia en Markdown de cada entrada y página."
+
+#. Author of the plugin
+#: tbe-geo.php
+msgid "Torresburriel Estudio"
+msgstr "Torresburriel Estudio"
+
+#. Author URI of the plugin
+#: tbe-geo.php
+msgid "https://torresburriel.com/"
+msgstr "https://torresburriel.com/"
+
+#: includes/class-tbe-geo-admin.php:54 includes/class-tbe-geo-admin.php:55
+#: includes/class-tbe-geo-admin.php:137
+msgid "AI visits"
+msgstr "Visitas de IA"
+
+#: includes/class-tbe-geo-admin.php:82
+msgid "See the AI visits"
+msgstr "Ver las visitas de IA"
+
+#: includes/class-tbe-geo-admin.php:105
+msgid "You are not allowed to change these settings."
+msgstr "No tienes permiso para cambiar estos ajustes."
+
+#: includes/class-tbe-geo-admin.php:133 includes/class-tbe-geo-admin.php:240
+#: includes/class-tbe-geo-admin.php:261
+msgid "Visits"
+msgstr "Visitas"
+
+#: includes/class-tbe-geo-admin.php:134
+msgid "Settings"
+msgstr "Ajustes"
+
+#: includes/class-tbe-geo-admin.php:138
+msgid "Sections of AI visits"
+msgstr "Secciones de visitas de IA"
+
+#: includes/class-tbe-geo-admin.php:166
+msgid ""
+"The rules to count visits to static files are not in the .htaccess file of "
+"the site root, maybe because WordPress cannot write in it. Save the settings"
+" again, or add the rules by hand:"
+msgstr ""
+"Las reglas para contar las visitas a archivos estáticos no están en el "
+"archivo .htaccess de la raíz de la web, quizá porque WordPress no puede "
+"escribir en él. Vuelve a guardar los ajustes o añade las reglas a mano:"
+
+#: includes/class-tbe-geo-admin.php:171
+msgid ""
+"WP Super Cache serves its cached pages before plugins load, so visits from "
+"these bots to cached pages are not counted. In Settings, WP Super Cache, "
+"Advanced, add these lines to “Rejected User Agents”:"
+msgstr ""
+"WP Super Cache sirve sus páginas en caché antes de que se carguen los "
+"plugins, así que las visitas de estos bots a páginas en caché no se cuentan."
+" En Ajustes, WP Super Cache, Avanzado, añade estas líneas a «Rejected User "
+"Agents»:"
+
+#: includes/class-tbe-geo-admin.php:214
+msgid "Period"
+msgstr "Periodo"
+
+#. translators: %d: number of days.
+#: includes/class-tbe-geo-admin.php:217
+msgid "Last %d day"
+msgid_plural "Last %d days"
+msgstr[0] "Último %d día"
+msgstr[1] "Últimos %d días"
+
+#: includes/class-tbe-geo-admin.php:220
+msgid "Show"
+msgstr "Mostrar"
+
+#: includes/class-tbe-geo-admin.php:225
+msgid "Visits from AI bots"
+msgstr "Visitas de bots de IA"
+
+#: includes/class-tbe-geo-admin.php:226
+msgid "Pages visited"
+msgstr "Páginas visitadas"
+
+#: includes/class-tbe-geo-admin.php:227
+msgid "Different bots"
+msgstr "Bots distintos"
+
+#: includes/class-tbe-geo-admin.php:228
+msgid "Visits to the Markdown version"
+msgstr "Visitas a la versión en Markdown"
+
+#: includes/class-tbe-geo-admin.php:232
+msgid ""
+"No AI bot has visited the website in this period yet. Visits are counted "
+"from the moment the plugin is active."
+msgstr ""
+"Todavía no ha visitado la web ningún bot de IA en este periodo. Las visitas "
+"se cuentan desde que el plugin está activo."
+
+#: includes/class-tbe-geo-admin.php:238 includes/class-tbe-geo-admin.php:261
+msgid "Bots"
+msgstr "Bots"
+
+#: includes/class-tbe-geo-admin.php:240
+msgid "Bot"
+msgstr "Bot"
+
+#: includes/class-tbe-geo-admin.php:240
+msgid "Company"
+msgstr "Empresa"
+
+#: includes/class-tbe-geo-admin.php:240
+msgid "Purpose"
+msgstr "Para qué"
+
+#: includes/class-tbe-geo-admin.php:240
+msgid "Pages"
+msgstr "Páginas"
+
+#: includes/class-tbe-geo-admin.php:240
+msgid "Last visit"
+msgstr "Última visita"
+
+#: includes/class-tbe-geo-admin.php:259
+msgid "Most visited pages"
+msgstr "Páginas más visitadas"
+
+#: includes/class-tbe-geo-admin.php:261
+msgid "Page"
+msgstr "Página"
+
+#: includes/class-tbe-geo-admin.php:261
+msgid "In Markdown"
+msgstr "En Markdown"
+
+#: includes/class-tbe-geo-admin.php:277
+msgid "Visits by day"
+msgstr "Visitas por día"
+
+#: includes/class-tbe-geo-admin.php:279
+msgid "Day"
+msgstr "Día"
+
+#: includes/class-tbe-geo-admin.php:283
+msgid "Total"
+msgstr "Total"
+
+#: includes/class-tbe-geo-admin.php:312
+msgid "How to read it"
+msgstr "Cómo leerlo"
+
+#: includes/class-tbe-geo-admin.php:313
+msgid "crawlers that collect content to train language models."
+msgstr "rastreadores que recogen contenido para entrenar modelos de lenguaje."
+
+#: includes/class-tbe-geo-admin.php:314
+msgid "crawlers that index content so an AI search engine can cite it."
+msgstr ""
+"rastreadores que indexan el contenido para que un buscador con IA pueda "
+"citarlo."
+
+#: includes/class-tbe-geo-admin.php:315
+msgid ""
+"an assistant fetched the page because a person asked it something. It is the"
+" closest thing to a real reader."
+msgstr ""
+"un asistente ha consultado la página porque una persona le ha preguntado "
+"algo. Es lo más parecido a un lector real."
+
+#: includes/class-tbe-geo-admin.php:316
+msgid ""
+"Bots are recognised by their user agent, which anyone can imitate, so take "
+"the figures as an indication. No IP address or personal data is stored."
+msgstr ""
+"Los bots se reconocen por su agente de usuario, que cualquiera puede imitar,"
+" así que toma las cifras como una indicación. No se guarda ninguna dirección"
+" IP ni ningún dato personal."
+
+#: includes/class-tbe-geo-admin.php:340
+msgid "The settings have not been saved:"
+msgstr "No se han guardado los ajustes:"
+
+#: includes/class-tbe-geo-admin.php:346
+msgid "The settings have been saved."
+msgstr "Se han guardado los ajustes."
+
+#: includes/class-tbe-geo-admin.php:348
+msgid ""
+"The settings have been saved, but WordPress cannot write in the .htaccess "
+"file. Add the rules shown above by hand."
+msgstr ""
+"Se han guardado los ajustes, pero WordPress no puede escribir en el archivo "
+".htaccess. Añade a mano las reglas que aparecen arriba."
+
+#: includes/class-tbe-geo-admin.php:355
+#: includes/class-tbe-geo-markdown.php:262
+msgid "Markdown version"
+msgstr "Versión en Markdown"
+
+#: includes/class-tbe-geo-admin.php:356
+msgid ""
+"Each post and page also answers at its address ending in .md, with a clean "
+"text version that assistants and agents read better than HTML. The HTML page"
+" announces it with a link in its head."
+msgstr ""
+"Cada entrada y página responde también en su dirección terminada en .md, con"
+" una versión de texto limpia que los asistentes y los agentes leen mejor que"
+" el HTML. La página HTML la anuncia con un enlace en su cabecera."
+
+#: includes/class-tbe-geo-admin.php:357
+msgid "Offer the Markdown version"
+msgstr "Ofrecer la versión en Markdown"
+
+#: includes/class-tbe-geo-admin.php:358
+msgid "Content types"
+msgstr "Tipos de contenido"
+
+#: includes/class-tbe-geo-admin.php:368
+msgid "Static files"
+msgstr "Archivos estáticos"
+
+#: includes/class-tbe-geo-admin.php:369
+msgid ""
+"The web server serves some files without WordPress, such as llms.txt or "
+"folders of static pages. To count AI visits to them, the plugin adds a few "
+"rules to the .htaccess file of the site root that send only AI bots through "
+"WordPress. Everyone else keeps getting the files straight from the server."
+msgstr ""
+"El servidor web sirve algunos archivos sin pasar por WordPress, como el "
+"llms.txt o las carpetas de páginas estáticas. Para contar las visitas de IA "
+"a esos archivos, el plugin añade unas reglas al archivo .htaccess de la raíz"
+" de la web que hacen pasar por WordPress solo a los bots de IA. El resto de "
+"visitantes sigue recibiendo los archivos directamente del servidor."
+
+#: includes/class-tbe-geo-admin.php:370
+msgid "Count visits to static files"
+msgstr "Contar las visitas a archivos estáticos"
+
+#: includes/class-tbe-geo-admin.php:371
+msgid "Files and folders"
+msgstr "Archivos y carpetas"
+
+#: includes/class-tbe-geo-admin.php:371
+msgid ""
+"One per line, relative to the site root. End folders with a slash, for "
+"example promo/."
+msgstr ""
+"Uno por línea, desde la raíz de la web. Termina las carpetas con una barra, "
+"por ejemplo promo/."
+
+#: includes/class-tbe-geo-admin.php:374
+msgid "Data"
+msgstr "Datos"
+
+#: includes/class-tbe-geo-admin.php:377
+msgid "Keep the visits for this many days"
+msgstr "Días que se guardan las visitas"
+
+#: includes/class-tbe-geo-admin.php:379 includes/class-tbe-geo-admin.php:406
+msgid "Error:"
+msgstr "Error:"
+
+#: includes/class-tbe-geo-admin.php:384
+msgid "Save the settings"
+msgstr "Guardar los ajustes"
+
+#: includes/class-tbe-geo-bots.php:100
+msgid "Model training"
+msgstr "Entrenamiento de modelos"
+
+#: includes/class-tbe-geo-bots.php:102
+msgid "AI search"
+msgstr "Búsqueda con IA"
+
+#: includes/class-tbe-geo-bots.php:104
+msgid "Asked by a person"
+msgstr "Consulta de una persona"
+
+#: includes/class-tbe-geo-bots.php:106
+msgid "Other"
+msgstr "Otros"
+
+#. translators: %s: what the person typed.
+#: includes/class-tbe-geo-settings.php:70
+msgid ""
+"“%s” is not a valid path. Use paths inside your site, such as llms.txt or "
+"promo/."
+msgstr ""
+"«%s» no es una ruta válida. Usa rutas dentro de tu web, como llms.txt o "
+"promo/."
+
+#: includes/class-tbe-geo-settings.php:80
+msgid "Keep the data between 30 and 3,650 days."
+msgstr "Guarda los datos entre 30 y 3650 días."

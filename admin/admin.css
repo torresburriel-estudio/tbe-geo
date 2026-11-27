@@ -1,0 +1,90 @@
+/* TBE GEO, dashboard screen. */
+
+.tbe-geo-period {
+	margin: 16px 0;
+}
+
+.tbe-geo-period select {
+	min-height: 32px;
+}
+
+.tbe-geo-totals {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 12px;
+	margin: 16px 0 24px;
+	padding: 0;
+	list-style: none;
+}
+
+.tbe-geo-totals li {
+	flex: 1 1 180px;
+	margin: 0;
+	padding: 12px 16px;
+	background: #fff;
+	border: 1px solid #c3c4c7;
+}
+
+.tbe-geo-total-value {
+	display: block;
+	font-size: 28px;
+	line-height: 1.2;
+	font-weight: 600;
+	color: #1d2327;
+}
+
+.tbe-geo-total-label {
+	display: block;
+	color: #3c434a;
+}
+
+.tbe-geo-table {
+	max-width: 64rem;
+	margin-bottom: 24px;
+}
+
+.tbe-geo-table th[scope="row"] {
+	font-weight: 400;
+}
+
+.tbe-geo-table .num {
+	text-align: right;
+	font-variant-numeric: tabular-nums;
+}
+
+.tbe-geo-explain {
+	list-style: disc;
+	padding-left: 1.5em;
+	max-width: 48rem;
+}
+
+.tbe-geo-section {
+	max-width: 48rem;
+	margin: 24px 0;
+	padding: 4px 20px 12px;
+	background: #fff;
+	border: 1px solid #c3c4c7;
+}
+
+.tbe-geo-section label,
+.tbe-geo-section legend {
+	font-weight: 600;
+	color: #1d2327;
+}
+
+.tbe-geo-section fieldset label {
+	font-weight: 400;
+}
+
+.tbe-geo-error {
+	color: #b32d2e;
+}
+
+.tbe-geo-code {
+	max-width: 64rem;
+	padding: 8px 12px;
+	overflow-x: auto;
+	background: #f6f7f7;
+	border: 1px solid #c3c4c7;
+	white-space: pre;
+}
